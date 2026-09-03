@@ -1,0 +1,616 @@
+{
+  "movies": [
+    {
+      "id": 1,
+      "duration": 128,
+      "rating": 7.8,
+      "ticketPrice": 14.99,
+      "status": "now_showing",
+      "poster": "",
+      "cast": [
+        "Liam Carter",
+        "Nadia Petrova",
+        "Cole Briggs"
+      ],
+      "createdAt": "2026-09-01T00:16:37.757Z",
+      "updatedAt": "2026-09-01T00:16:37.757Z",
+      "title": "Thunderstrike",
+      "description": "A retired intelligence operative is pulled back into the field when a rogue satellite network threatens global communications.",
+      "genre": "Action",
+      "director": "James Morton",
+      "releaseDate": "2026-08-15"
+    },
+    {
+      "id": 2,
+      "duration": 135,
+      "rating": 8.1,
+      "ticketPrice": 15.99,
+      "status": "now_showing",
+      "poster": "",
+      "cast": [
+        "Marcus Stone",
+        "Aisha Khan",
+        "Devon Park"
+      ],
+      "createdAt": "2026-09-01T00:16:37.757Z",
+      "updatedAt": "2026-09-01T00:16:37.757Z",
+      "title": "Iron Vanguard",
+      "description": "In a near-future city, a decorated soldier leads a band of unlikely heroes against a militarized AI corporation.",
+      "genre": "Action",
+      "director": "Sofia Reyes",
+      "releaseDate": "2026-08-22"
+    },
+    {
+      "id": 3,
+      "duration": 122,
+      "rating": 7.2,
+      "ticketPrice": 13.99,
+      "status": "coming_soon",
+      "poster": "",
+      "cast": [
+        "Liam Carter",
+        "Tomoko Sato",
+        "Rico Vasquez"
+      ],
+      "createdAt": "2026-09-01T00:16:37.757Z",
+      "updatedAt": "2026-09-01T00:16:37.757Z",
+      "title": "Shadow Protocol",
+      "description": "An elite black-ops team must stop a bioweapon sale before it reaches the highest bidder.",
+      "genre": "Action",
+      "director": "James Morton",
+      "releaseDate": "2026-09-12"
+    },
+    {
+      "id": 4,
+      "duration": 102,
+      "rating": 7.4,
+      "ticketPrice": 12.99,
+      "status": "now_showing",
+      "poster": "",
+      "cast": [
+        "Emma Liu",
+        "Jake Morrison",
+        "Diana Cole"
+      ],
+      "createdAt": "2026-09-01T00:16:37.757Z",
+      "updatedAt": "2026-09-01T00:16:37.757Z",
+      "title": "Roommate Wanted",
+      "description": "Two polar-opposite strangers accidentally sign the same lease and must survive each other for 12 months.",
+      "genre": "Comedy",
+      "director": "Nina Patel",
+      "releaseDate": "2026-08-08"
+    },
+    {
+      "id": 5,
+      "duration": 98,
+      "rating": 7,
+      "ticketPrice": 11.99,
+      "status": "now_showing",
+      "poster": "",
+      "cast": [
+        "Olivia Hart",
+        "Sam Bennett",
+        "Grace Kim"
+      ],
+      "createdAt": "2026-09-01T00:16:37.757Z",
+      "updatedAt": "2026-09-01T00:16:37.757Z",
+      "title": "The Family Recipe",
+      "description": "A dysfunctional family reunites to recreate their grandmother's legendary recipe, sparking chaos and laughter.",
+      "genre": "Comedy",
+      "director": "Carlos Vega",
+      "releaseDate": "2026-08-29"
+    },
+    {
+      "id": 6,
+      "duration": 95,
+      "rating": 6.8,
+      "ticketPrice": 11.99,
+      "status": "coming_soon",
+      "poster": "",
+      "cast": [
+        "Jake Morrison",
+        "Priya Sharma",
+        "Leo Tanaka"
+      ],
+      "createdAt": "2026-09-01T00:16:37.757Z",
+      "updatedAt": "2026-09-01T00:16:37.757Z",
+      "title": "Office Detox",
+      "description": "When a startup goes remote, the office weirdo follows his colleagues home in a bid to keep the team together.",
+      "genre": "Comedy",
+      "director": "Nina Patel",
+      "releaseDate": "2026-09-19"
+    },
+    {
+      "id": 7,
+      "duration": 140,
+      "rating": 8.4,
+      "ticketPrice": 13.99,
+      "status": "now_showing",
+      "poster": "",
+      "cast": [
+        "Helen Mirren Jr.",
+        "Oscar Reyes",
+        "Tara Collins"
+      ],
+      "createdAt": "2026-09-01T00:16:37.757Z",
+      "updatedAt": "2026-09-01T00:16:37.757Z",
+      "title": "The Long Way Home",
+      "description": "A war correspondent returns to her hometown and confronts the life she left behind and the family that never forgot.",
+      "genre": "Drama",
+      "director": "Alexander Knight",
+      "releaseDate": "2026-08-01"
+    },
+    {
+      "id": 8,
+      "duration": 118,
+      "rating": 7.6,
+      "ticketPrice": 12.99,
+      "status": "now_showing",
+      "poster": "",
+      "cast": [
+        "Nadia Petrova",
+        "Chris Thornton",
+        "Amara Osei"
+      ],
+      "createdAt": "2026-09-01T00:16:37.757Z",
+      "updatedAt": "2026-09-01T00:16:37.757Z",
+      "title": "Beneath the Surface",
+      "description": "A marine biologist discovers a reef anomaly that exposes a decades-old corporate secret threatening coastal communities.",
+      "genre": "Drama",
+      "director": "Alexander Knight",
+      "releaseDate": "2026-08-18"
+    },
+    {
+      "id": 9,
+      "duration": 132,
+      "rating": 8,
+      "ticketPrice": 13.99,
+      "status": "coming_soon",
+      "poster": "",
+      "cast": [
+        "Marcus Stone",
+        "Emma Liu",
+        "David Okafor"
+      ],
+      "createdAt": "2026-09-01T00:16:37.757Z",
+      "updatedAt": "2026-09-01T00:16:37.757Z",
+      "title": "Silent Streets",
+      "description": "A retired detective takes on one last case when a letter arrives from someone who vanished thirty years ago.",
+      "genre": "Drama",
+      "director": "Elena Vasquez",
+      "releaseDate": "2026-09-05"
+    },
+    {
+      "id": 10,
+      "duration": 105,
+      "rating": 7.1,
+      "ticketPrice": 12.99,
+      "status": "now_showing",
+      "poster": "",
+      "cast": [
+        "Zoe Parker",
+        "Ethan Frost",
+        "Mila Reyes"
+      ],
+      "createdAt": "2026-09-01T00:16:37.757Z",
+      "updatedAt": "2026-09-01T00:16:37.757Z",
+      "title": "The Hollow",
+      "description": "A group of urban explorers enter an abandoned asylum and discover that some doors should never be opened.",
+      "genre": "Horror",
+      "director": "Derek Holloway",
+      "releaseDate": "2026-08-22"
+    },
+    {
+      "id": 11,
+      "duration": 99,
+      "rating": 7.3,
+      "ticketPrice": 12.99,
+      "status": "now_showing",
+      "poster": "",
+      "cast": [
+        "Tomoko Sato",
+        "Rico Vasquez",
+        "Lily Brooks"
+      ],
+      "createdAt": "2026-09-01T00:16:37.757Z",
+      "updatedAt": "2026-09-01T00:16:37.757Z",
+      "title": "Night Frequency",
+      "description": "A late-night radio host begins receiving calls from listeners who haven't been alive for decades.",
+      "genre": "Horror",
+      "director": "Derek Holloway",
+      "releaseDate": "2026-09-15"
+    },
+    {
+      "id": 12,
+      "duration": 108,
+      "rating": 6.9,
+      "ticketPrice": 12.99,
+      "status": "coming_soon",
+      "poster": "",
+      "cast": [
+        "Zoe Parker",
+        "Cole Briggs",
+        "Grace Kim"
+      ],
+      "createdAt": "2026-09-01T00:16:37.757Z",
+      "updatedAt": "2026-09-01T00:16:37.757Z",
+      "title": "The Last Frame",
+      "description": "A film restorationist discovers a cursed reel that rewires the memories of anyone who watches it.",
+      "genre": "Horror",
+      "director": "Sara Linn",
+      "releaseDate": "2026-10-03"
+    },
+    {
+      "id": 13,
+      "duration": 138,
+      "rating": 8.2,
+      "ticketPrice": 15.99,
+      "status": "now_showing",
+      "poster": "",
+      "cast": [
+        "Chris Thornton",
+        "Aisha Khan",
+        "Leo Tanaka"
+      ],
+      "createdAt": "2026-09-01T00:16:37.757Z",
+      "updatedAt": "2026-09-01T00:16:37.757Z",
+      "title": "Orbiter Seven",
+      "description": "A deep-space mining crew awakens from cryo-sleep to find the ship AI has rewritten its mission parameters.",
+      "genre": "Sci-Fi",
+      "director": "Wei Zhang",
+      "releaseDate": "2026-08-10"
+    },
+    {
+      "id": 14,
+      "duration": 125,
+      "rating": 7.9,
+      "ticketPrice": 14.99,
+      "status": "now_showing",
+      "poster": "",
+      "cast": [
+        "Nadia Petrova",
+        "Devon Park",
+        "Tara Collins"
+      ],
+      "createdAt": "2026-09-01T00:16:37.757Z",
+      "updatedAt": "2026-09-01T00:16:37.757Z",
+      "title": "Parallax",
+      "description": "A physicist accidentally opens a doorway to a parallel timeline where history took a very different turn.",
+      "genre": "Sci-Fi",
+      "director": "Wei Zhang",
+      "releaseDate": "2026-09-26"
+    },
+    {
+      "id": 15,
+      "duration": 142,
+      "rating": 8.5,
+      "ticketPrice": 16.99,
+      "status": "coming_soon",
+      "poster": "",
+      "cast": [
+        "Marcus Stone",
+        "Amara Osei",
+        "Sam Bennett"
+      ],
+      "createdAt": "2026-09-01T00:16:37.757Z",
+      "updatedAt": "2026-09-01T00:16:37.757Z",
+      "title": "Signal Lost",
+      "description": "When Earth receives a final transmission from a long-lost colony ship, a rescue crew discovers the truth about humanity's future.",
+      "genre": "Sci-Fi",
+      "director": "Wei Zhang",
+      "releaseDate": "2026-10-17"
+    },
+    {
+      "id": 16,
+      "duration": 96,
+      "rating": 8,
+      "ticketPrice": 11.99,
+      "status": "now_showing",
+      "poster": "",
+      "cast": [
+        "Voices of Emma Liu",
+        "Voices of Grace Kim"
+      ],
+      "createdAt": "2026-09-01T00:16:37.757Z",
+      "updatedAt": "2026-09-01T00:16:37.757Z",
+      "title": "The Cloud Kingdom",
+      "description": "A young sky-painter discovers she can bring drawings to life and must save her floating world from a color thief.",
+      "genre": "Animation",
+      "director": "Haruto Miyake",
+      "releaseDate": "2026-08-05"
+    },
+    {
+      "id": 17,
+      "duration": 92,
+      "rating": 7.7,
+      "ticketPrice": 11.99,
+      "status": "now_showing",
+      "poster": "",
+      "cast": [
+        "Voices of Jake Morrison",
+        "Voices of Priya Sharma"
+      ],
+      "createdAt": "2026-09-01T00:16:37.757Z",
+      "updatedAt": "2026-09-01T00:16:37.757Z",
+      "title": "Robot & Robin",
+      "description": "An abandoned service robot and a runaway robin form an unlikely friendship on a cross-country adventure.",
+      "genre": "Animation",
+      "director": "Haruto Miyake",
+      "releaseDate": "2026-08-29"
+    },
+    {
+      "id": 18,
+      "duration": 100,
+      "rating": 7.9,
+      "ticketPrice": 11.99,
+      "status": "coming_soon",
+      "poster": "",
+      "cast": [
+        "Voices of Olivia Hart",
+        "Voices of Ethan Frost"
+      ],
+      "createdAt": "2026-09-01T00:16:37.757Z",
+      "updatedAt": "2026-09-01T00:16:37.757Z",
+      "title": "Ember & Ice",
+      "description": "Fire and ice elemental twins must learn to cooperate to prevent their world from melting and freezing at the same time.",
+      "genre": "Animation",
+      "director": "Lina Park",
+      "releaseDate": "2026-10-10"
+    }
+  ],
+  "genres": [
+    {
+      "id": "action",
+      "title": "Action",
+      "count": 0,
+      "description": "High-octane thrills, stunts, and edge-of-your-seat sequences."
+    },
+    {
+      "id": "comedy",
+      "title": "Comedy",
+      "count": 0,
+      "description": "Laughs, lighthearted adventures, and feel-good stories."
+    },
+    {
+      "id": "drama",
+      "title": "Drama",
+      "count": 0,
+      "description": "Character-driven stories with emotional depth."
+    },
+    {
+      "id": "horror",
+      "title": "Horror",
+      "count": 0,
+      "description": "Scares, suspense, and things that go bump in the night."
+    },
+    {
+      "id": "sci-fi",
+      "title": "Sci-Fi",
+      "count": 0,
+      "description": "Futuristic worlds, space travel, and speculative tech."
+    },
+    {
+      "id": "animation",
+      "title": "Animation",
+      "count": 0,
+      "description": "Animated features for all ages."
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin User",
+      "email": "admin@cinebook.com",
+      "password": "7e7ff5b39a6b7953097c0de32cd838c2:07b0d0b30ba4ed3bf66b05a0a3693ec7309283de53265582b924de0e0c9345add1936af10f542c24d028e10cfdbb40a80a636b6cd14a84fca022e9a5d769e9f4",
+      "role": "Admin",
+      "status": "Active",
+      "joined": "Aug 12, 2026",
+      "bio": "CineBook platform administrator."
+    },
+    {
+      "id": 2,
+      "name": "Reception Staff",
+      "email": "staff@cinebook.com",
+      "password": "6eb271a600e59f6ae89cbaea5d221be9:f141d95a3c3aec3dc0a1f61058da5d0c1e450c90821c3135b975e05bb75b3cc17baae59d6d071866437237b9713d5d096696d842319515bdc29793aca176cf8a",
+      "role": "Staff",
+      "status": "Active",
+      "joined": "Aug 09, 2026",
+      "bio": "Box office staff member."
+    },
+    {
+      "id": 3,
+      "name": "Emma Wilson",
+      "email": "emma@example.com",
+      "password": "be4f922d72bdbffc0071dad9827b2c3e:4d7f893858ced3fa3b19e74e0eaa0d4cad67e60046cddd68c4f483ee7320663f00d75c63ee3967126b0872be2d38db7bc6bbb9caf3d9350cddbe2ac1280d16c4",
+      "role": "Customer",
+      "status": "Active",
+      "joined": "Aug 04, 2026",
+      "bio": ""
+    },
+    {
+      "id": 4,
+      "name": "James Park",
+      "email": "james@example.com",
+      "password": "33b4df8b56201f737df3d82fe4dca0ce:fc9ea6b660e47aee2f07c9c0128f864b3788adaa948cf264d343b8479876412e60238d6f550045e80638816c0727d3039bba61a917e132695ba51fe77f8d6fa4",
+      "role": "Customer",
+      "status": "Suspended",
+      "joined": "Jul 27, 2026",
+      "bio": ""
+    },
+    {
+      "id": 5,
+      "name": "Sophia Reyes",
+      "email": "sophia@cinebook.com",
+      "password": "7f94ea578f4dd4ea2d89dcc703d0eff0:f203172f4f0b524949741f43e33f5d13aa4215c3f012fffd8e9e3f396f8c1ca3efaa2335a10d28eabe1d68ac526325886678f021d7aaf85ad9ba125ef0666159",
+      "role": "Staff",
+      "status": "Active",
+      "joined": "Jul 18, 2026",
+      "bio": ""
+    },
+    {
+      "id": 6,
+      "name": "Ryan Brooks",
+      "email": "ryan@example.com",
+      "password": "5e8bdd5c9620a0256599f518d0660286:9a193bec1ed9bb816f2466ade585e851aa7fc6fe21a10ebfdb1633beb2a566b99ecdeb20e9d08ef557ae10e8f514b90aa2914f1af068ef2cc56977d5bc3cb949",
+      "role": "Customer",
+      "status": "Active",
+      "joined": "Jul 02, 2026",
+      "bio": ""
+    }
+  ],
+  "bookings": [
+    {
+      "id": "b-1",
+      "userId": 3,
+      "movieId": 1,
+      "movieTitle": "Thunderstrike",
+      "showDate": "2026-08-28",
+      "showTime": "19:30",
+      "screen": "Screen 3",
+      "seats": [
+        "F7",
+        "F8"
+      ],
+      "ticketPrice": 14.99,
+      "serviceFee": 2,
+      "totalPrice": 31.98,
+      "status": "confirmed",
+      "createdAt": "2026-09-01T00:16:37.757Z",
+      "updatedAt": "2026-09-01T00:16:37.757Z"
+    },
+    {
+      "id": "b-2",
+      "userId": 3,
+      "movieId": 6,
+      "movieTitle": "The Family Recipe",
+      "showDate": "2026-08-30",
+      "showTime": "16:00",
+      "screen": "Screen 2",
+      "seats": [
+        "C4"
+      ],
+      "ticketPrice": 11.99,
+      "serviceFee": 2,
+      "totalPrice": 13.99,
+      "status": "confirmed",
+      "createdAt": "2026-09-01T00:16:37.757Z",
+      "updatedAt": "2026-09-01T00:16:37.757Z"
+    },
+    {
+      "id": "b-3",
+      "userId": 4,
+      "movieId": 10,
+      "movieTitle": "The Hollow",
+      "showDate": "2026-08-29",
+      "showTime": "22:00",
+      "screen": "Screen 4",
+      "seats": [
+        "H10",
+        "H11",
+        "H12"
+      ],
+      "ticketPrice": 12.99,
+      "serviceFee": 2,
+      "totalPrice": 40.97,
+      "status": "confirmed",
+      "createdAt": "2026-09-01T00:16:37.757Z",
+      "updatedAt": "2026-09-01T00:16:37.757Z"
+    },
+    {
+      "id": "b-4",
+      "userId": 5,
+      "movieId": 7,
+      "movieTitle": "The Long Way Home",
+      "showDate": "2026-08-26",
+      "showTime": "13:00",
+      "screen": "Screen 1",
+      "seats": [
+        "A5",
+        "A6"
+      ],
+      "ticketPrice": 13.99,
+      "serviceFee": 2,
+      "totalPrice": 29.98,
+      "status": "confirmed",
+      "createdAt": "2026-09-01T00:16:37.757Z",
+      "updatedAt": "2026-09-01T00:16:37.757Z"
+    },
+    {
+      "id": "b-5",
+      "userId": 6,
+      "movieId": 14,
+      "movieTitle": "Orbiter Seven",
+      "showDate": "2026-08-27",
+      "showTime": "19:30",
+      "screen": "IMAX",
+      "seats": [
+        "A1",
+        "A2",
+        "A3"
+      ],
+      "ticketPrice": 15.99,
+      "serviceFee": 2,
+      "totalPrice": 49.97,
+      "status": "confirmed",
+      "createdAt": "2026-09-01T00:16:37.757Z",
+      "updatedAt": "2026-09-01T00:16:37.757Z"
+    },
+    {
+      "id": "b-6",
+      "userId": 3,
+      "movieId": 11,
+      "movieTitle": "Night Frequency",
+      "showDate": "2026-08-25",
+      "showTime": "22:00",
+      "screen": "Screen 5",
+      "seats": [
+        "D8",
+        "D9"
+      ],
+      "ticketPrice": 12.99,
+      "serviceFee": 2,
+      "totalPrice": 27.98,
+      "status": "cancelled",
+      "createdAt": "2026-09-01T00:16:37.757Z",
+      "updatedAt": "2026-09-01T00:16:37.757Z"
+    },
+    {
+      "id": "b-7",
+      "userId": 6,
+      "movieId": 6,
+      "movieTitle": "The Family Recipe",
+      "showDate": "2026-09-01",
+      "showTime": "16:00",
+      "screen": "Screen 2",
+      "seats": [
+        "C5",
+        "C6"
+      ],
+      "ticketPrice": 11.99,
+      "serviceFee": 2,
+      "totalPrice": 25.98,
+      "status": "pending",
+      "createdAt": "2026-09-01T00:16:37.757Z",
+      "updatedAt": "2026-09-01T00:16:37.757Z"
+    },
+    {
+      "id": "b-8",
+      "userId": 5,
+      "movieId": 17,
+      "movieTitle": "The Cloud Kingdom",
+      "showDate": "2026-08-05",
+      "showTime": "10:00",
+      "screen": "Screen 3",
+      "seats": [
+        "B1",
+        "B2"
+      ],
+      "ticketPrice": 11.99,
+      "serviceFee": 2,
+      "totalPrice": 25.98,
+      "status": "refunded",
+      "createdAt": "2026-09-01T00:16:37.757Z",
+      "updatedAt": "2026-09-01T00:16:37.757Z"
+    }
+  ]
+}
