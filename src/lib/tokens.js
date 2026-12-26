@@ -1,5 +1,9 @@
 import crypto from 'node:crypto'
 
+if (process.env.VERCEL && !process.env.TOKEN_SECRET) {
+  throw new Error('TOKEN_SECRET environment variable is required in deployment.')
+}
+
 const SECRET = process.env.TOKEN_SECRET || 'cinebook-dev-secret-change-me'
 const DEFAULT_TTL_SECONDS = 60 * 60 * 24 * 7
 
