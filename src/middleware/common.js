@@ -1,4 +1,6 @@
 const ALLOWED_ORIGINS = ['http://localhost:5173', 'http://127.0.0.1:5173', 'http://localhost:4173']
+// Extra origins for deployment, comma separated (e.g. https://my-app.vercel.app)
+  .concat((process.env.ALLOWED_ORIGINS || '').split(',').map((o) => o.trim().replace(/\/$/, '')).filter(Boolean))
 
 export function cors(req, res, next) {
   const origin = req.headers.origin

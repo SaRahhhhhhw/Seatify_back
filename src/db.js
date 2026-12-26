@@ -4,7 +4,10 @@ import { fileURLToPath } from 'node:url'
 import { buildSeedData } from './seed.js'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
-const DATA_DIR = process.env.DATA_DIR || path.join(__dirname, '..', 'data')
+const BUNDLED_DB = path.join(__dirname, '..', 'data', 'db.json')
+// Vercel only allows writing under /tmp, and anything written there is temporary.
+const DATA_DIR =
+  process.env.DATA_DIR || (process.env.VERCEL ? '/tmp/data' : path.join(__dirname, '..', 'data'))
 const DB_FILE = path.join(DATA_DIR, 'db.json')
 
 let writeChain = Promise.resolve()
@@ -12,6 +15,10 @@ let writeChain = Promise.resolve()
 function ensureDbFile() {
   if (!fs.existsSync(DATA_DIR)) fs.mkdirSync(DATA_DIR, { recursive: true })
   if (!fs.existsSync(DB_FILE)) {
+    if (fs.existsSync(BUNDLED_DB)) {
+      fs.writeFileSync(DB_FILE, fs.readFileSync(BUNDLED_DB))
+      return
+    }
     fs.writeFileSync(DB_FILE, JSON.stringify(buildSeedData(), null, 2))
     console.log(`[db] created seed database at ${DB_FILE}`)
   }
